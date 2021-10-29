@@ -2,6 +2,5 @@
 In deze wiki kan je alles vinden wat ik heb gemaakt. 
 
 ### Inhoud
-* Introductie
-* Concept
+* logboek
 * Assignment: Clean the dataset
