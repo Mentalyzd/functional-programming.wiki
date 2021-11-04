@@ -43,5 +43,5 @@ console.log(kucoinRes) //log: {RAW_DATA_OBJECT}
 console.log(wazirxRes ) //log: {RAW_DATA_OBJECT}
 ```
 
-Vanaf hier begin ik met het data transforming
+[Vanaf hier begin ik met data transforming](https://github.com/Mentalyzd/functional-programming/wiki/Data-transforming)
 
