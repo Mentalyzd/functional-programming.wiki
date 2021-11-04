@@ -5,11 +5,12 @@
 
 Voor dit project gebruik de data van Kucoin en Wazirx. Deze partijen hebben een beide een REST api die je kan bereiken via een endpoint. Hierbij hoef je geen authenticator te gebruiken.
 
+# Endpoints
 Voor Kucoin is dat: ``https://api.kucoin.com/api/v1/market/stats?symbol=MARKET-SYMBOL``
 
 en voor Wazirxis dat: ``https://api.wazirx.com/api/v2/trades?market=MARKETSYMBOL``
-zoals je kan zien is de parameter voor beide api vrijwel hetzelfde. Dat betekent dat ik de data van de apis kan combineren wanneer ik dezelfde market symbol opgeef. Om te zorgen voor beide dezelfde market terug krijg heb ik een functie geschreven.
 
+zoals je kan zien is de parameter voor beide api vrijwel hetzelfde. Dat betekent dat ik de data van de apis kan combineren wanneer ik dezelfde market symbol opgeef. Om te zorgen voor beide dezelfde market terug krijg heb ik een functie geschreven.
 
 ```js
 const processSymbols = (symbol, pair) => {return symbol + '-' + pair}
@@ -23,4 +24,6 @@ let wazirxMarket= marketUndash (processSymbols('btc', 'usdt'))
 console.log('kucoin market param:' + kucoinMarket + ', wazirx market param:' + wazirxMarket)
 //log: 'kucoin market param: BTC-USDT, wazirx market param: btcusdt'
 ```
+
+# Kucoin data 
 
