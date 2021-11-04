@@ -45,6 +45,7 @@ const changeRate = (n) => {
 ```
 
 # Wazirx data transformeren
+Hetzelfde als bij Kucoin wil ik alleen de data waarmee ik wat ga  doen. 
 
 ```js
 //schoon Wazirx data op
@@ -77,7 +78,11 @@ const cleanWazirxObj = (arr, prices) => {
     }
     return ar.reverse()
 }
+```
 
+Voor de data van Wazirx moest ik een aantal dingen berekenen zoals hoe hoog de stafen in een de chart moeten zijn.
+
+```js
 //berekent hoelang de staven in de staaf grafiek moeten zijn
 const calcPercentage = (maxPrice, minPrice, currentPrice ,roof, cutOff, multi) => {
 
@@ -86,6 +91,12 @@ const calcPercentage = (maxPrice, minPrice, currentPrice ,roof, cutOff, multi) =
     let pricePerc = priceCutOff / (maxPrice * roof) * 100
     return pricePerc * multi
   }
+
+```
+
+Hiervoor had ik data nodig van max min values. Deze kan ik ophalen van deze functie.
+
+```js
 
 //berekent max en min values uit een object
 const getMaxMinValues = (obj, key) => {
@@ -100,11 +111,4 @@ const getMaxMinValues = (obj, key) => {
     o['max' + key] = Math.max(...array)
     return o
   }
-
-//haalt stuk weg uit string die niet nodig is
-//bijv. zet: '2021-11-04T14:41:15Z'
-//om naar: '14:41:15'
-const cleanUpTimeData = (t) => {
-    return t.slice(11, -1)
-}
 ```
