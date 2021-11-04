@@ -16,6 +16,9 @@ const processSymbols = (symbol, pair) => {return symbol + '-' + pair}
 const marketUndash = (market) => {return market.toLowerCase().replace("-", "")}
 const marketCaps = (market) => {return market.toUpperCase()}
 
-let kucoinMarket = marketCaps(processSymbols(req.query.symbol, req.query.pair))
-let wazirxMarket= marketUndash (processSymbols(req.query.symbol, req.query.pair))
+let kucoinMarket = marketCaps(processSymbols('btc', 'usdt'))
+let wazirxMarket= marketUndash (processSymbols('btc', 'usdt'))
 ```
+
+console.log('kucoin market param:' + kucoinMarket + ', wazirx market param:' + wazirxMarket)
+//log: 'kucoin market param: BTC-USDT, wazirx market param: btcusdt'
