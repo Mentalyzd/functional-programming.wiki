@@ -5,6 +5,7 @@ In deze wiki kan je alles vinden wat ik heb gemaakt tijdens de Tech-track van In
 
 # Inhoud
 1. [Wat houd dit project in?](https://github.com/Mentalyzd/functional-programming/wiki#wat-houd-dit-project-in)
-2. [Wat houd dit project in?](https://github.com/Mentalyzd/functional-programming/wiki#mijn-apis)
+2. [Mijn apis](https://github.com/Mentalyzd/functional-programming/wiki#mijn-apis)
 
-# Mijn Apis
+# Mijn apis
+In dit project geef ik natuurlijk data weet, maar deze data komt niet van mij. Hiervoor gebruik ik een externe Api. De apis die ik gebruik zijn: [Kucoin](https://api.kucoin.com/api/v1/market/stats?symbol=BTC-USDT) en [Wazirx](https://api.wazirx.com/api/v2/trades?market=btcusdt)
