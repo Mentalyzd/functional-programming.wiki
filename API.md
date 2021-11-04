@@ -27,7 +27,8 @@ console.log('kucoin market param:' + kucoinMarket + ', wazirx market param:' + w
 
 # De data ophalen
 Voor het ophalen van de data gebruik een eigen fetch functie waarbij de dynamisch word opgehaald door de endpoint en de market door te geven.
-```
+
+```js
 let kucoinRes = await fetchApiDataset(kucoinEndpoint, kucoinMarket)
 let wazirxRes = await fetchApiDataset(wazirxEndpoint, wazirxMarket)
 
