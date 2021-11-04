@@ -9,3 +9,5 @@ In deze wiki kan je alles vinden wat ik heb gemaakt tijdens de Tech-track van In
 
 # Mijn apis
 In dit project geef ik natuurlijk data weet, maar deze data komt niet van mij. Hiervoor gebruik ik een externe Api. De apis die ik gebruik zijn: [Kucoin](https://api.kucoin.com/api/v1/market/stats?symbol=BTC-USDT) en [Wazirx](https://api.wazirx.com/api/v2/trades?market=btcusdt). Wanneer je de link opent, kan je zien dat je in de url parameters mee moet geven. Deze parameters bereken ik aan de backend van mijn applicatie. Deze apis geven beide informatie  terug over de gekozen market die je door geeft als parameters. Kucoin geeft algemeene actuele informatie en Wazirx geeft actuele prijs data waarmee je een chart zou kunnen genereren.
+
+Ik leg hier meer overuit onder het kopje API
