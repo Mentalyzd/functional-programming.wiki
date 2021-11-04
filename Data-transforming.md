@@ -47,14 +47,23 @@ const changeRate = (n) => {
 # Wazirx data transformeren
 
 ```js
+//schoon Wazirx data op
 const cleanWazirxObj = (arr, prices) => {
+
+    //set welke data ik terug wil krijgen
     let order = ['price', 'volume', 'created_at']
     let ar = []
+
+    //ga values in objecten in de array langs en geef alleen de data terug uit 'order'
     for (let i=0; i < arr.length; i++) {
         let o = {}
         for (let j=0; j < order.length; j++) {
+
+            //schoon de datum/tijd data op
             if(order[j] == 'created_at') {
                 o[order[j]] = cleanUpTimeData(arr[i][order[j]])
+
+            //als order bij 'price' is bereken dan een nieuwe value aan de hand van functie
             } else if(order[j] == 'price') {
                 o['pricePerc'] = calcPercentage(prices.maxprice, prices.minprice, arr[i][order[j]], 1.5, 0.99, 10)
                 o[order[j]] = arr[i][order[j]]
@@ -62,26 +71,39 @@ const cleanWazirxObj = (arr, prices) => {
                 o[order[j]] = arr[i][order[j]]
             }
         }
+
+        //construeer de array opnieuw met de nieuwe objecten
         ar.push(o)
     }
     return ar.reverse()
 }
 
+//berekent hoelang de staven in de staaf grafiek moeten zijn
 const calcPercentage = (maxPrice, minPrice, currentPrice ,roof, cutOff, multi) => {
+
+    //complexe wiskundige berekeningen :p
     let priceCutOff = currentPrice - (minPrice * cutOff)
     let pricePerc = priceCutOff / (maxPrice * roof) * 100
     return pricePerc * multi
   }
 
+//berekent max en min values uit een object
 const getMaxMinValues = (obj, key) => {
     let array = []
     let o = {}
+    
+    //zet values om in een array
     for(var i=obj.length-1; i>=0; i--) array.push(obj[i][key])
+
+    //maak weer object
     o['min' + key] = Math.min(...array)
     o['max' + key] = Math.max(...array)
     return o
   }
 
+//haalt stuk weg uit string die niet nodig is
+//bijv. zet: '2021-11-04T14:41:15Z'
+//om naar: '14:41:15'
 const cleanUpTimeData = (t) => {
     return t.slice(11, -1)
 }
