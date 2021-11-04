@@ -10,6 +10,7 @@ Voor Kucoin is dat: ``https://api.kucoin.com/api/v1/market/stats?symbol=MARKET-S
 en voor Wazirxis dat: ``https://api.wazirx.com/api/v2/trades?market=MARKETSYMBOL``
 zoals je kan zien is de parameter voor beide api vrijwel hetzelfde. Dat betekent dat ik de data van de apis kan combineren wanneer ik dezelfde market symbol opgeef. Om te zorgen voor beide dezelfde market terug krijg heb ik een functie geschreven.
 
+
 ```js
 const processSymbols = (symbol, pair) => {return symbol + '-' + pair}
 
