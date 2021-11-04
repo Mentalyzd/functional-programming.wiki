@@ -7,7 +7,8 @@ Alleereerst wil ik uit het object alleen de data terug dat ik ga gebruiken. Hier
 ```js
 const cleanKucoinObj = (RAW_KUCOIN_OBJ) => {
     let o = {}
-    let order = ['last', 'changePrice', 'changeRate', 'buy', 'sell', 'low', 'high', 'vol', 'volValue' , 'averagePrice']
+    let order = ['last', 'changePrice', 'changeRate', 'buy',
+    'sell', 'low', 'high', 'vol', 'volValue' , 'averagePrice']
     for (let i=0; i < order.length; i++) o[order[i]] = obj[order[i]]
     return o
 }
