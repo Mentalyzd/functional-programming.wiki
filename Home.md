@@ -21,7 +21,7 @@ Uiteindelijk is het de bedoeling dat je de ruwe data omzet in data die voor jou 
 Lees er meer over: [Data transforming](https://github.com/Mentalyzd/functional-programming/wiki/data-transforming)
 
 # Peer review
-Voor de peer review 
+Voor de peer review heeft Davey Zaal mij werk na gekeken. Hierbij heeft hij handige feedback terug gegeven aan mijn die ik gelijk heb geimplementeerd.
 
 Lees er meer over: [Peer review](https://github.com/Mentalyzd/functional-programming/wiki/Peer-review)
 
