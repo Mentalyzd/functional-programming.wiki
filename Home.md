@@ -28,4 +28,4 @@ Lees er meer over: [Peer review](https://github.com/Mentalyzd/functional-program
 # Logboek
 In mijn logboek beschrijf ik wat ik van dag tot dag heb gedaan en waar ik op die dag tegen aan liep.
 
-Lees het gehele logboek: Mijn logboek
+Lees het gehele logboek: [Mijn logboek](https://github.com/Mentalyzd/functional-programming/wiki/Logboek)
