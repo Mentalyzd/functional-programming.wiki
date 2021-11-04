@@ -1,2 +1,2 @@
 # Mijn api
-![wazirx](https://wazirx.com/static/media/wazirx-logo-blue.8f74de7a.png)
+![wazirx](https://entrackr.com/wp-content/uploads/2021/06/Wazirx.jpg.webp)
