@@ -6,13 +6,26 @@ In deze wiki kan je alles vinden wat ik heb gemaakt tijdens de Tech-track van In
 # Inhoud
 1. [Wat houd dit project in?](https://github.com/Mentalyzd/functional-programming/wiki#wat-houd-dit-project-in)
 2. [Mijn apis](https://github.com/Mentalyzd/functional-programming/wiki#mijn-apis)
+3. [Data transformeren](https://github.com/Mentalyzd/functional-programming/wiki#data-transformeren)
+4. [Peer review](https://github.com/Mentalyzd/functional-programming/wiki#peer-review)
+5. [Logboek](https://github.com/Mentalyzd/functional-programming/wiki#logboek)
 
 # Mijn apis
 In dit project geef ik natuurlijk data weet, maar deze data komt niet van mij. Hiervoor gebruik ik een externe Api. De apis die ik gebruik zijn: [Kucoin](https://api.kucoin.com/api/v1/market/stats?symbol=BTC-USDT) en [Wazirx](https://api.wazirx.com/api/v2/trades?market=btcusdt). Wanneer je de link opent, kan je zien dat je in de url parameters mee moet geven. Deze parameters bereken ik aan de backend van mijn applicatie. Deze apis geven beide informatie  terug over de gekozen market die je door geeft als parameters. Kucoin geeft algemeene actuele informatie en Wazirx geeft actuele prijs data waarmee je een chart zou kunnen genereren.
 
-Lees er meer hierover: API
+Lees er meer over: API
 
 # Data transformeren
 Uiteindelijk is het de bedoeling dat je de ruwe data omzet in data die voor jou applicatie nodig is. Dit heet data transforming, je kan bijvoorbeeld door deze methode te gebruiken nieuwe data genereren of bestaande data opschonen en refactorenen.
 
-Lees er meer hierover: Data transforming
+Lees er meer over: Data transforming
+
+# Peer review
+In mijn logboek beschrijf ik wat ik van dag tot dag heb gedaan en waar ik op die dag tegen aan liep.
+
+Lees er meer over: Peer review
+
+# Logboek
+In mijn logboek beschrijf ik wat ik van dag tot dag heb gedaan en waar ik op die dag tegen aan liep.
+
+Lees het gehele logboek: Mijn logboek
