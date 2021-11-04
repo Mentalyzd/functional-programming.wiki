@@ -25,5 +25,21 @@ console.log('kucoin market param:' + kucoinMarket + ', wazirx market param:' + w
 //log: 'kucoin market param: BTC-USDT, wazirx market param: btcusdt'
 ```
 
-# Kucoin data 
+# De data ophalen
+Voor het ophalen van de data gebruik een eigen fetch functie waarbij de dynamisch word opgehaald door de endpoint en de market door te geven.
+```
+let kucoinRes = await fetchApiDataset(kucoinEndpoint, kucoinMarket)
+let wazirxRes = await fetchApiDataset(wazirxEndpoint, wazirxMarket)
+
+const fetchApiDataset = async (endpoint, market) => {
+    return new Promise((resolve, reject) => {
+        request( endpoint + market, {json: true}, (error, result, response) => {
+            !error && result.statusCode == 200 ? resolve(response) : reject(error)
+        })
+    }).catch(error => error)
+}
+
+console.log(kucoinRes) //log: {RAW_DATA_OBJECT}
+console.log(wazirxRes ) //log: {RAW_DATA_OBJECT}
+```
 
