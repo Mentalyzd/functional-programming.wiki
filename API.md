@@ -14,5 +14,5 @@ https://api.kucoin.com/api/v1/market/stats?symbol=MARKET-SYMBOL
 Voor Wazirxis dat:
 
 ``
-https://api.kucoin.com/api/v1/market/stats?symbol=MARKET-SYMBOL
+https://api.wazirx.com/api/v2/trades?market=btcusdtMARKET-SYMBOL
 ``
