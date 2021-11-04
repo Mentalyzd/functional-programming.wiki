@@ -85,12 +85,4 @@ const getMaxMinValues = (obj, key) => {
 const cleanUpTimeData = (t) => {
     return t.slice(11, -1)
 }
-
-
-const cleanKucoinObj = (obj) => {
-    let o = {}
-    let order = ['last', 'changePrice', 'changeRate', 'buy', 'sell', 'low', 'high', 'vol', 'volValue' , 'averagePrice']
-    for (let i=0; i < order.length; i++) o[order[i]] = obj[order[i]]
-    return o
-}
 ```
