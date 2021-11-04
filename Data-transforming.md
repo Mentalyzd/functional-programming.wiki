@@ -31,10 +31,12 @@ const cleanKucoinValues = (obj) => {
     return obj
 }
 
+//Zet dollar teken voor string
 const setDollar = (n) => {
     return '$' + n.toString()
 }
 
+// Bekijkt of de value een '-' bevat zo niet voeg '+'  en verander value naar percentage
 const changeRate = (n) => {
     return n.includes('-') == true ? (n * 100).toString().slice(0, 5) + '%' : '+' + (n * 100).toString().slice(0, 5)  + '%'
 }
