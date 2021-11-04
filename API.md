@@ -3,8 +3,15 @@
 <br>
 <img src="https://cryptotips.eu/wp-content/uploads/2020/07/kucoin-review.png" width="200px">
 
-Voor dit project gebruik de data van Kucoin en Wazirx. Deze partijen hebben een beide een restful api die je kan bereiken via een endpoint.
-Voor kucoin is dat:
+Voor dit project gebruik de data van Kucoin en Wazirx. Deze partijen hebben een beide een restfull api die je kan bereiken via een endpoint.
+
+Voor Kucoin is dat:
+
+``
+https://api.kucoin.com/api/v1/market/stats?symbol=MARKET-SYMBOL
+``
+
+Voor Wazirxis dat:
 
 ``
 https://api.kucoin.com/api/v1/market/stats?symbol=MARKET-SYMBOL
