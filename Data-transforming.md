@@ -43,3 +43,54 @@ const changeRate = (n) => {
 }
 
 ```
+
+# Wazirx data transformeren
+
+```js
+const cleanWazirxObj = (arr, prices) => {
+    let order = ['price', 'volume', 'created_at']
+    let ar = []
+    for (let i=0; i < arr.length; i++) {
+        let o = {}
+        for (let j=0; j < order.length; j++) {
+            if(order[j] == 'created_at') {
+                o[order[j]] = cleanUpTimeData(arr[i][order[j]])
+            } else if(order[j] == 'price') {
+                o['pricePerc'] = calcPercentage(prices.maxprice, prices.minprice, arr[i][order[j]], 1.5, 0.99, 10)
+                o[order[j]] = arr[i][order[j]]
+            } else {
+                o[order[j]] = arr[i][order[j]]
+            }
+        }
+        ar.push(o)
+    }
+    return ar.reverse()
+}
+
+const calcPercentage = (maxPrice, minPrice, currentPrice ,roof, cutOff, multi) => {
+    let priceCutOff = currentPrice - (minPrice * cutOff)
+    let pricePerc = priceCutOff / (maxPrice * roof) * 100
+    return pricePerc * multi
+  }
+
+const getMaxMinValues = (obj, key) => {
+    let array = []
+    let o = {}
+    for(var i=obj.length-1; i>=0; i--) array.push(obj[i][key])
+    o['min' + key] = Math.min(...array)
+    o['max' + key] = Math.max(...array)
+    return o
+  }
+
+const cleanUpTimeData = (t) => {
+    return t.slice(11, -1)
+}
+
+
+const cleanKucoinObj = (obj) => {
+    let o = {}
+    let order = ['last', 'changePrice', 'changeRate', 'buy', 'sell', 'low', 'high', 'vol', 'volValue' , 'averagePrice']
+    for (let i=0; i < order.length; i++) o[order[i]] = obj[order[i]]
+    return o
+}
+```
