@@ -1,2 +1,2 @@
 # Mijn api
-![wazirx](https://research.binance.com/static/images/projects/wazirx/logo.png)
+![wazirx](https://wazirx.com/static/media/wazirx-logo-blue.8f74de7a.png)
