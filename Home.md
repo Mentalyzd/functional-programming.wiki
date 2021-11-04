@@ -4,5 +4,7 @@
 In deze wiki kan je alles vinden wat ik heb gemaakt tijdens de Tech-track van Information Design. Tijdens dit project leren wij functioneel programmeren, door middel hiervan kunnen wij de dataset opschonen. Ik heb ervoor gekozen om een webapp te maken in Node, ook heb ik ervoor gekozen om twee crypto apis te combineren. De opgeschoonde data visualiseer ik uiteindelijk in een mooie chart en tabellen.
 
 # Inhoud
-1. [logboek](http://github.com)
-2. [Assignment](http://github.com)
+1. [Wat houd dit project in?](https://github.com/Mentalyzd/functional-programming/wiki#wat-houd-dit-project-in)
+2. [Wat houd dit project in?](https://github.com/Mentalyzd/functional-programming/wiki#mijn-apis)
+
+# Mijn Apis
