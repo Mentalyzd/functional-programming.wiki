@@ -8,4 +8,4 @@ In deze wiki kan je alles vinden wat ik heb gemaakt tijdens de Tech-track van In
 2. [Mijn apis](https://github.com/Mentalyzd/functional-programming/wiki#mijn-apis)
 
 # Mijn apis
-In dit project geef ik natuurlijk data weet, maar deze data komt niet van mij. Hiervoor gebruik ik een externe Api. De apis die ik gebruik zijn: [Kucoin](https://api.kucoin.com/api/v1/market/stats?symbol=BTC-USDT) en [Wazirx](https://api.wazirx.com/api/v2/trades?market=btcusdt). Wanneer je de link opent, kan je zien dat je in de url parameters mee moet geven. Deze parameters bereken ik aan de backend van mijn applicatie. https://api.wazirx.com/api/v2/trades?market=BEREKENDE-MARKET
+In dit project geef ik natuurlijk data weet, maar deze data komt niet van mij. Hiervoor gebruik ik een externe Api. De apis die ik gebruik zijn: [Kucoin](https://api.kucoin.com/api/v1/market/stats?symbol=BTC-USDT) en [Wazirx](https://api.wazirx.com/api/v2/trades?market=btcusdt). Wanneer je de link opent, kan je zien dat je in de url parameters mee moet geven. Deze parameters bereken ik aan de backend van mijn applicatie. api.wazirx.com/api/v2/trades?market=BEREKENDE-MARKET
