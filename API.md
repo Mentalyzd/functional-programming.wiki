@@ -18,7 +18,8 @@ const marketCaps = (market) => {return market.toUpperCase()}
 
 let kucoinMarket = marketCaps(processSymbols('btc', 'usdt'))
 let wazirxMarket= marketUndash (processSymbols('btc', 'usdt'))
-```
 
 console.log('kucoin market param:' + kucoinMarket + ', wazirx market param:' + wazirxMarket)
 //log: 'kucoin market param: BTC-USDT, wazirx market param: btcusdt'
+```
+
