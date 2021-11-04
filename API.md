@@ -43,3 +43,5 @@ console.log(kucoinRes) //log: {RAW_DATA_OBJECT}
 console.log(wazirxRes ) //log: {RAW_DATA_OBJECT}
 ```
 
+Vanaf hier begin ik met het data transforming
+
